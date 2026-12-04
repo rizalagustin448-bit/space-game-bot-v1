@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="STARHAUL — Chart the Reach: fly a survey ship, scan seven planets, mind your fuel. A small browser space exploration game.">
+<meta name="theme-color" content="#05080f">
+<title>STARHAUL — Chart the Reach</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05080f; height: 100%; overflow: hidden; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #game { width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; display: block; background: #05080f; }
+  #status { color: #8fa3b8; font: 13px/1.4 system-ui, sans-serif; margin-top: 6px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p id="status">WASD / arrows thrust &middot; hold E to scan &middot; click a planet to mark it &middot; P pause &middot; R restart</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
